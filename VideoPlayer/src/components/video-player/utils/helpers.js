@@ -17,7 +17,6 @@ export function clamp(n, min, max) {
  * @returns {Array} Quality options with Auto + resolutions
  */
 export function buildQualityOptions(levels = []) {
-  // Auto + איכויות אמיתיות, עם דה-דופ לפי height (ניקח bitrate גבוה לכל height)
   const mapped = (levels || []).map((l, idx) => ({
     levelIndex: idx,
     height: Number.isFinite(l?.height) ? l.height : 0,

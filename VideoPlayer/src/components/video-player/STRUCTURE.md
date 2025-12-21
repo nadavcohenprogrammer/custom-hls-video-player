@@ -1,6 +1,5 @@
 # Video Player – Structure
 
-How the player is organized and how to import things cleanly.
 
 ## Directory tree (focused)
 

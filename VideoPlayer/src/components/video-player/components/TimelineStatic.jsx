@@ -37,8 +37,7 @@ export default function TimelineStatic({
         return (progressPct / 100) * duration;
     }, [progressPct, duration]);
 
-    // ✅ Segments: משתמשים ב-flexGrow לפי אורך הפרק (שניות)
-    // זה פותר בעיית "אחוזים + gap" שגורמת לגלישה.
+
     const segments = useMemo(() => {
         const valid =
             Array.isArray(chapters) &&
@@ -58,7 +57,6 @@ export default function TimelineStatic({
 
         if (valid && valid.length) return valid;
 
-        // fallback: אם אין chapters תקינים — segment אחד לכל הוידאו
         if (Number.isFinite(duration) && duration > 0) {
             return [{ title: "", start: 0, end: duration, len: duration }];
         }

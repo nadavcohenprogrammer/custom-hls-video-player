@@ -16,7 +16,7 @@ export default function VolumeWaves({ volume }) {
             ${level >= i ? "bg-white/90" : "bg-white/20"}
           `}
                     style={{
-                        height: `${6 + i * 3}px`, // גבהים מדורגים
+                        height: `${6 + i * 3}px`,
                     }}
                 />
             ))}
